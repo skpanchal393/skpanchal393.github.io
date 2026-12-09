@@ -119,7 +119,8 @@ h2{font-size:clamp(28px,3.3vw,42px);letter-spacing:-.03em;line-height:1.15;margi
 .case-shot:hover .open{opacity:1;transform:none}
 .case-tags{display:flex;gap:8px;flex-wrap:wrap}
 .tag{display:inline-block;background:var(--soft);border:1px solid var(--line);color:var(--ink2);font-weight:650;font-size:12px;padding:4px 11px;border-radius:99px}
-.t-teal{background:#ccfbf1;border-color:#99f6e4;color:#0f766e}.t-orange{background:#ffedd5;border-color:#fed7aa;color:#c2410c}.t-red{background:#fee2e2;border-color:#fecaca;color:#b91c1c}
+.t-teal{background:#ccfbf1;border-color:#99f6e4;color:#0f766e}.t-orange{background:#ffedd5;border-color:#fed7aa;color:#c2410c}.t-plum{background:#fce7f3;border-color:#fbcfe8;color:#9d174d}
+.t-red{background:#fee2e2;border-color:#fecaca;color:#b91c1c}
 .case-body h3{font-size:25px;line-height:1.25;letter-spacing:-.02em;margin:14px 0 10px}
 .case-lead{color:var(--muted);font-size:16px}
 .ps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
