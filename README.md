@@ -1,4 +1,4 @@
-# Shubham Panchal · Freelance Web Developer
+# Shubham Panchal · Website designer for shops and local businesses
 
 Portfolio site: services, live demo projects, process and contact.
 
