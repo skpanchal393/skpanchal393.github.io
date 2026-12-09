@@ -37,7 +37,7 @@
   $all('[data-plan]').forEach(function (a) {
     a.addEventListener('click', function () {
       var want = a.getAttribute('data-plan');
-      var map = { 'Starter website': 'Starter website', 'Business website': 'Business website (booking / ordering)', 'Custom web app': 'Custom web app', 'Free website audit': 'Free website audit' };
+      var map = { 'Starter website': 'Starter website', 'Business website': 'Business website (booking / ordering)', 'Online store': 'Online store', 'Free website audit': 'Free website audit' };
       if (map[want]) needSel.value = map[want];
     });
   });
