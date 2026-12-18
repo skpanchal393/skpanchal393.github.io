@@ -5,8 +5,8 @@ window.SITE = {
   city: "Ahmedabad, Gujarat",
   areas: "Ahmedabad · Gandhinagar · Himmatnagar · Remote worldwide",
   email: "skpanchal393@gmail.com",
-  whatsapp: "",       // digits with country code, e.g. "919876543210"
-  github: "",         // e.g. "https://github.com/yourname"
+  whatsapp: "918140705283",
+  github: "https://github.com/skpanchal393",
   linkedin: "",       // e.g. "https://www.linkedin.com/in/yourname"
   experienceYears: 7,
 };

@@ -286,3 +286,15 @@ h2{font-size:clamp(28px,3.3vw,42px);letter-spacing:-.03em;line-height:1.15;margi
   .foot-grid{grid-template-columns:1fr}
   .audit-in h2{font-size:26px}
 }
+
+/* get price */
+.get-price{color:var(--brand);font-weight:600}
+.get-price:hover,.demo-link:hover{text-decoration:underline}
+.demo-link{color:var(--ink2);font-weight:600}
+.from .sep{color:var(--muted);margin:0 6px}
+.price-box{background:var(--soft);border:1px solid var(--line);border-radius:28px;padding:56px 48px;text-align:center;max-width:900px;margin:0 auto}
+.price-box .sub{margin:0 auto}
+.price-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:30px 0 26px}
+.price-points{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;color:var(--ink2);font-size:14.5px}
+.cinfo a{color:var(--brand);font-weight:600}
+@media (max-width:640px){.price-box{padding:40px 22px}.price-btns .btn{width:100%;justify-content:center}}

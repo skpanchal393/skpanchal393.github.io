@@ -32,6 +32,21 @@
   if (S.email) add(foot, 'mailto:' + S.email, S.email);
   if (waBase) add(foot, waBase, 'WhatsApp');
 
+  // contact details in the contact list
+  $all('[data-wa-link]').forEach(function (a) { if (waBase) { a.href = waBase + '?text=' + hello; a.target = '_blank'; a.rel = 'noopener'; } });
+  $all('[data-mail-link]').forEach(function (a) { if (S.email) { a.href = 'mailto:' + S.email; a.textContent = S.email; } });
+  $all('[data-show]').forEach(function (li) { var k = li.getAttribute('data-show'); if (k === 'whatsapp' ? !waBase : !S[k]) li.style.display = 'none'; });
+
+  // "Get the price" buttons → WhatsApp (or email) with the question pre-filled
+  var first = (S.name || '').split(' ')[0];
+  function priceText(what) { return 'Hi ' + first + ', I saw your website. Could you tell me the price for ' + (what || 'a website for my business') + '?\nMy business: \nWhere: '; }
+  function priceWa(what) { return waBase ? waBase + '?text=' + encodeURIComponent(priceText(what)) : ''; }
+  function priceMail(what) { return S.email ? 'mailto:' + S.email + '?subject=' + encodeURIComponent('Price enquiry: ' + (what || 'website')) + '&body=' + encodeURIComponent(priceText(what)) : ''; }
+  function setLink(a, href) { if (!href) return false; a.href = href; if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener'; } return true; }
+  $all('[data-price]').forEach(function (a) { var w = a.getAttribute('data-price'); setLink(a, priceWa(w)) || setLink(a, priceMail(w)); });
+  $all('[data-price-wa]').forEach(function (a) { if (!setLink(a, priceWa())) a.style.display = 'none'; });
+  $all('[data-price-mail]').forEach(function (a) { if (!setLink(a, priceMail())) a.style.display = 'none'; });
+
   // plan buttons preselect the enquiry type
   var needSel = document.getElementById('needSel');
   $all('[data-plan]').forEach(function (a) {
